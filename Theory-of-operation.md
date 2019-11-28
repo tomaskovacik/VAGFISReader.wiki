@@ -8,7 +8,7 @@
 
 ## Radio mode
 
-Radio make 100us pulse on ENABLE line (i did not know why, maybe it's just bug or something in blaupunkt radios, I use audi concert radio). Then goes ENABLE high and transfer on data/clk lines begin.
+Radio send 18bytes long packet each time when text needs to be changed on the cluster (for example, a new station was tuned or similar), this always is sent. When data are successfully received by the cluster 100us long pulse is used to acknowledge this.
 
 ## Navigation mode:
 
